@@ -1,0 +1,6 @@
+dual_gpu_game
+*.o
+*.log
+.DS_Store
+.vscode/
+.idea/
